@@ -1,4 +1,4 @@
-# MLOps Iris Classifier
+# MLOps Lab 2 - Version A
 
 A sample ML project used to demonstrate Git-based version control
 workflows in an MLOps context.
