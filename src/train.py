@@ -4,7 +4,7 @@ from sklearn.datasets import load_iris
 from sklearn.linear_model import LogisticRegression
 from sklearn.model_selection import train_test_split
 from sklearn.metrics import accuracy_score
-
+from sklearn.metrics import classification_report
 
 def main():
     X, y = load_iris(return_X_y=True)
@@ -16,7 +16,8 @@ def main():
     preds = model.predict(X_test)
     acc = accuracy_score(y_test, preds)
     print(f"Accuracy: {acc:.4f}")
-
+    print(classification_report(y_test, preds))
 
 if __name__ == "__main__":
     main()
+    
